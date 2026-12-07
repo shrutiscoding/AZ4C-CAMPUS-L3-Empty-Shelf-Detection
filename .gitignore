@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Generated synthetic dataset
+data/shelves/
+
+# Temporary training outputs, logs, and intermediate checkpoints
+runs/
+*.pt
+*.pth
+*.ckpt
+*.cache
+.ipynb_checkpoints/
+wandb/
